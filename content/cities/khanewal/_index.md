@@ -1,6 +1,6 @@
 ---
 title: Khanewal
 url: /khanewal/
-latitude: 30.295
-longitude: 71.912
+latitude: 30.299
+longitude: 71.922
 ---
