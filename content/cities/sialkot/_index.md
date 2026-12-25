@@ -1,6 +1,6 @@
 ---
 title: Sialkot
 url: /sialkot/
-latitude: 32.495
-longitude: 74.55
+latitude: 32.489
+longitude: 74.547
 ---
